@@ -1,4 +1,4 @@
-**[Lawson Hart](https://lawsonhart.me)** · [x/twt](https://x.com/sumboutlaw) · [insta](https://instagram.com/lawsonwtf) · [discord](https://discordapp.com/users/527167786200465418) · [email](mailto:me@lawsonhart.me) · [monyon](https://buymeacoffee.com/lawsonhart)
+**[blog/posts](https://lawsonhart.me)** · [x/twt](https://x.com/sumboutlaw) · [insta](https://instagram.com/lawsonwtf) · [discord](https://discordapp.com/users/527167786200465418) · [email](mailto:me@lawsonhart.me) · [monyon](https://buymeacoffee.com/lawsonhart)
 
 Full-stack developer / engineer from the Dallas-Fort Worth Metroplex\
 *[I make things](https://lawsonhart.me/tags/project/) that solve very inadequate/self made issues (most of the time)*
